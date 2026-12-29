@@ -1,0 +1,46 @@
+{
+  "platform": "Linux x86_64",
+  "weights": {
+    "weights/head.pt": {
+      "bytes": 630385,
+      "sha256": "13c9be5f829184f99d164171e93d188006cf19a923cfd35611a2270af5cfd836"
+    },
+    "weights/preview.pth": {
+      "bytes": 1858193,
+      "sha256": "172a2de094141a2c157ebcac4cb09e3b9062a137b785c92c1d6182635b86543f"
+    },
+    "weights/static.npz": {
+      "bytes": 5287,
+      "sha256": "26191d6de2a23644a70836034faca89337d909602ab7c9512fe402818d06a1bc"
+    },
+    "weights/endpoints/manifest.json": {
+      "bytes": 1054,
+      "sha256": "f2bad8227cfb2c06074aa0e1857571f7e4fde7f972d6e32142bc05216c919e77"
+    },
+    "weights/endpoints/receiver.pth": {
+      "bytes": 230533535,
+      "sha256": "0ff6349450ee0d6ef9d0fb8835429752b14010843a3b6ca313dd444b36dd04a8"
+    },
+    "weights/endpoints/sender.pth": {
+      "bytes": 11285584,
+      "sha256": "88e38635ded31697d6c8bc166a77880dc1289fb21e7bb2bb956edf2b6cdfac6f"
+    },
+    "weights/training/E21.pth": {
+      "bytes": 697539705,
+      "sha256": "75da48a18609eb8f8dfad00c23d5b39567dda66b6af2c0a1f389540810391f7b"
+    },
+    "weights/training/E28.pth": {
+      "bytes": 697533615,
+      "sha256": "a9b357ed1029fb83532bb4fa1f6ae86c212a603248383fe290d7aca98461c522"
+    },
+    "weights/training/graph.pth": {
+      "bytes": 233108245,
+      "sha256": "6d6de19d27804fe45e7d81cfd8e1fbab13b4ea808fd573365e0718add36623c3"
+    },
+    "weights/training/reference.pt": {
+      "bytes": 112012267,
+      "sha256": "4a0692f205c1ef24a32ad0debb96d7d3f40a59babcfb822529d195611235b854"
+    }
+  },
+  "release": "v1.0.0"
+}
