@@ -1,0 +1,12 @@
+{
+  "profile": "aerotfc_static_seb1_4x4_v1",
+  "frozen_baseline": "endpoints.json",
+  "wire": "SEB1",
+  "block_size": 4,
+  "default_q": 10.699239730834961,
+  "table": {
+    "path": "../weights/static.npz",
+    "sha256": "26191d6de2a23644a70836034faca89337d909602ab7c9512fe402818d06a1bc",
+    "bytes": 5287
+  }
+}

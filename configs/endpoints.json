@@ -1,0 +1,8 @@
+{
+  "endpoints": {
+    "directory": "../weights/endpoints",
+    "manifest": {
+      "sha256": "f2bad8227cfb2c06074aa0e1857571f7e4fde7f972d6e32142bc05216c919e77"
+    }
+  }
+}
